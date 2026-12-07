@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-16",
+  "date": "2026-12-07",
   "events": [
     {
       "id": "30381c5bb542805e8494f10f3114e0c4",
@@ -170,15 +170,15 @@
       "dateWarning": false
     },
     {
-      "id": "33b81c5bb54280fa886dc48aa53d057b",
-      "nom": "Podcast Datagen datagouv + IA",
-      "date": "2026-12-11",
+      "id": "42a81c5bb542802cae32d5f5e3ea70e5",
+      "nom": "Soirée client KPC Bordeaux",
+      "date": "2027-01-21",
       "dateWarning": false
     },
     {
       "id": "41081c5bb54280998509c29f976d1703",
       "nom": "Préparation KDD 2027",
-      "date": "2026-12-31",
+      "date": "2027-02-26",
       "dateWarning": false
     }
   ]
