@@ -1,6 +1,6 @@
 {
-  "genereLe": "2026-12-07T21:02:48.547Z",
-  "aujourdhui": "2026-12-07",
+  "genereLe": "2026-12-14T22:56:23.138Z",
+  "aujourdhui": "2026-12-14",
   "anneeEnCours": 2026,
   "anneeSuivante": 2027,
   "anneePrecedente": {
@@ -179,6 +179,21 @@
       "statut": "Terminé"
     },
     {
+      "id": "31881c5bb542806fac65e7de0a1a250e",
+      "nom": "SNOWFLAKE / COALAESCE / FIVETRAN / OMNI - Event - Paris -ANNULE",
+      "date": "2026-06-23",
+      "format": "Présentiel",
+      "editeurs": [
+        "Coalesce",
+        "Snowflake",
+        "Fivetran",
+        "Omni"
+      ],
+      "codeSF": "2026-KPC-EVENT-FRDTLA-2026-0623",
+      "dateWarning": false,
+      "statut": "Terminé"
+    },
+    {
       "id": "31881c5bb54280afa98fc48b0542d720",
       "nom": "DATAGALAXY -  Event REX Apicil - Lyon",
       "date": "2026-06-25",
@@ -310,18 +325,6 @@
       "statut": "Terminé"
     },
     {
-      "id": "30481c5bb542808c802ec603f6ab7029",
-      "nom": "ADIRA LYON",
-      "date": "2026-12-01",
-      "format": "Présentiel",
-      "editeurs": [
-        "KPC"
-      ],
-      "codeSF": "",
-      "dateWarning": false,
-      "statut": "Terminé"
-    },
-    {
       "id": "3a081c5bb54280febf24f1a646548d98",
       "nom": "Salon adopt IA Paris 3&4 dec",
       "date": "2026-12-03",
@@ -343,7 +346,19 @@
       ],
       "codeSF": "2026-KPC-SALON-IA-MONTPELLIER-1209",
       "dateWarning": false,
-      "statut": "Actif"
+      "statut": "Terminé"
+    },
+    {
+      "id": "33b81c5bb54280fa886dc48aa53d057b",
+      "nom": "Podcast Datagen datagouv + IA - reporté 2027",
+      "date": "2026-12-11",
+      "format": "Présentiel",
+      "editeurs": [
+        "KPC"
+      ],
+      "codeSF": "",
+      "dateWarning": false,
+      "statut": "Terminé"
     },
     {
       "id": "42a81c5bb542802cae32d5f5e3ea70e5",
