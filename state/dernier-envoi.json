@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "events": [
     {
       "id": "30381c5bb542805e8494f10f3114e0c4",
@@ -86,6 +86,12 @@
       "dateWarning": false
     },
     {
+      "id": "31881c5bb542806fac65e7de0a1a250e",
+      "nom": "SNOWFLAKE / COALAESCE / FIVETRAN / OMNI - Event - Paris -ANNULE",
+      "date": "2026-06-23",
+      "dateWarning": false
+    },
+    {
       "id": "31881c5bb54280afa98fc48b0542d720",
       "nom": "DATAGALAXY -  Event REX Apicil - Lyon",
       "date": "2026-06-25",
@@ -149,12 +155,6 @@
       "id": "30481c5bb5428018a37ef742f2c2477d",
       "nom": "PARTNER AFTERWORKS - Paris",
       "date": "2026-11-19",
-      "dateWarning": false
-    },
-    {
-      "id": "30481c5bb542808c802ec603f6ab7029",
-      "nom": "ADIRA LYON",
-      "date": "2026-12-01",
       "dateWarning": false
     },
     {

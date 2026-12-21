@@ -1,6 +1,6 @@
 {
-  "genereLe": "2026-12-15T04:06:13.260Z",
-  "aujourdhui": "2026-12-15",
+  "genereLe": "2026-12-21T13:13:24.385Z",
+  "aujourdhui": "2026-12-21",
   "anneeEnCours": 2026,
   "anneeSuivante": 2027,
   "anneePrecedente": {
@@ -345,18 +345,6 @@
         "KPC"
       ],
       "codeSF": "2026-KPC-SALON-IA-MONTPELLIER-1209",
-      "dateWarning": false,
-      "statut": "Terminé"
-    },
-    {
-      "id": "33b81c5bb54280fa886dc48aa53d057b",
-      "nom": "Podcast Datagen datagouv + IA - reporté 2027",
-      "date": "2026-12-11",
-      "format": "Présentiel",
-      "editeurs": [
-        "KPC"
-      ],
-      "codeSF": "",
       "dateWarning": false,
       "statut": "Terminé"
     },
